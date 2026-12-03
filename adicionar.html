@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guild Arcanum | Adicionar Fragmentos</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/js-av2.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="painel">
+
+            <header>
+                <p>Aventureiro conectado:</p>
+                <span id="email-usuario"></span>
+            </header>
+
+            <h1>FORTALECER RELICÁRIO</h1>
+
+            <p>Adicione fragmentos ao estoque arcano.</p>
+
+            <form id="form-adicionar">
+
+                <label for="quantidade">
+                    Quantidade de fragmentos
+                </label>
+
+                <input
+                    type="number"
+                    id="quantidade"
+                    min="1"
+                    step="1"
+                    placeholder="Digite a quantidade"
+                    required
+                >
+
+                <p id="mensagem"></p>
+
+                <button type="submit">
+                    Adicionar fragmentos
+                </button>
+
+            </form>
+
+            <a href="menu.html">Retornar ao salão da guilda</a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

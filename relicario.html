@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guild Arcanum | Registrar Artefato</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/js-av2.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="painel">
+
+            <header>
+                <p>Aventureiro conectado:</p>
+                <span id="email-usuario"></span>
+            </header>
+
+            <h1>REGISTRO DE ARTEFATO</h1>
+
+            <p>Cadastre um novo item no relicário da guilda.</p>
+
+            <form id="form-relicario">
+
+                <label for="nome">Nome do artefato</label>
+                <input type="text" id="nome" placeholder="Ex: Espada de Gelo" required>
+
+                <label for="categoria">Categoria</label>
+                <input type="text" id="categoria" placeholder="Ex: Arma" required>
+
+                <label for="origem">Origem</label>
+                <input type="text" id="origem" placeholder="Ex: Montanhas do Norte" required>
+
+                <label for="raridade">Raridade</label>
+                <input type="text" id="raridade" placeholder="Ex: Lendário" required>
+
+                <label for="quantidade">Quantidade de fragmentos</label>
+                <input type="number" id="quantidade" min="0" step="1" required>
+
+                <p id="mensagem"></p>
+
+                <button type="submit">
+                    Gravar artefato
+                </button>
+
+            </form>
+
+            <a href="menu.html">Retornar ao salão da guilda</a>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

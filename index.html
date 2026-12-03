@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guild Arcanum | Entrada</title>
+
+    <!-- Conexão com o arquivo de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Carrega o JavaScript externo após a leitura do HTML -->
+    <script src="js/js-av2.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Componentes do grupo: NOME 1, NOME 2, NOME 3 -->
+    <!-- Área principal da página -->
+    <main class="container">
+
+        <section class="painel">
+
+            <h1>GUILD ARCANUM</h1>
+
+            <p>Portal de acesso dos guardiões</p>
+
+            <!-- Formulário de login -->
+            <form id="form-login">
+
+                <label for="email">E-mail do aventureiro</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+                <label for="senha">Senha de acesso</label>
+
+                <input
+                    type="password"
+                    id="senha"
+                    placeholder="Digite sua senha"
+                    required
+                >
+
+                <!-- Local onde o JavaScript exibirá mensagens -->
+                <p id="mensagem"></p>
+
+                <button type="submit">
+                    Entrar na Guilda
+                </button>
+
+            </form>
+
+            <!-- Link para a página de cadastro -->
+            <a href="cadastro.html">
+                Registrar novo aventureiro
+            </a>
+
+            <!-- Botão para encerrar o sistema -->
+            <button type="button" id="btn-encerrar">
+                Encerrar sistema
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+
+/* =================================================
+   GUILD ARCANUM — IDENTIDADE VISUAL
+   Tema: fantasia medieval e magia arcana
+================================================= */
+
+:root {
+    --fundo: #090d18;
+    --painel: #151d2d;
+    --painel-claro: #1e2b40;
+    --azul: #38bdf8;
+    --azul-escuro: #075985;
+    --dourado: #c9a96e;
+    --texto: #e8edf5;
+    --texto-suave: #aab7c9;
+    --erro: #ff7777;
+    --sucesso: #7ee0a3;
+    --borda: rgba(201, 169, 110, 0.35);
+    --sombra: 0 15px 45px rgba(0, 0, 0, 0.35);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 32px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--texto);
+    font-family: Georgia, "Times New Roman", serif;
+    background:
+        radial-gradient(ellipse at top, rgba(21, 67, 105, 0.35), transparent 55%),
+        linear-gradient(145deg, #080b13, var(--fundo) 55%, #111a2b);
+}
+
+/* Área principal */
+
+.container {
+    width: 100%;
+    max-width: 680px;
+    margin: auto;
+}
+
+.painel,
+.container > main,
+main.painel {
+    width: 100%;
+    padding: 36px;
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    background: linear-gradient(145deg, rgba(30, 43, 64, 0.97), rgba(15, 22, 36, 0.98));
+    box-shadow: var(--sombra), 0 0 25px rgba(56, 189, 248, 0.06);
+}
+
+/* Títulos e textos */
+
+h1, h2 {
+    margin-bottom: 14px;
+    color: var(--dourado);
+    text-align: center;
+    letter-spacing: 1.5px;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+    text-shadow: 0 0 18px rgba(56, 189, 248, 0.2);
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+p {
+    margin: 12px 0;
+    color: var(--texto-suave);
+    line-height: 1.6;
+}
+
+header {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto 18px;
+    color: var(--texto-suave);
+    text-align: right;
+}
+
+header span,
+#email-usuario {
+    color: var(--azul);
+    font-weight: bold;
+}
+
+/* Formulários */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 22px;
+}
+
+label {
+    color: var(--dourado);
+    font-size: 0.95rem;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px 14px;
+    color: var(--texto);
+    background: #0b1220;
+    border: 1px solid #34445c;
+    border-radius: 8px;
+    font: inherit;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--azul);
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.12);
+}
+
+input::placeholder {
+    color: #77869b;
+}
+
+input[readonly] {
+    color: var(--azul);
+    background: #172338;
+    cursor: default;
+}
+
+/* Botões e links */
+
+button,
+.botao {
+    display: inline-block;
+    padding: 13px 18px;
+    color: #07111d;
+    background: linear-gradient(135deg, var(--dourado), #ead3a0);
+    border: 1px solid var(--dourado);
+    border-radius: 8px;
+    font: bold 1rem Georgia, serif;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+
+button:hover,
+.botao:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    box-shadow: 0 7px 20px rgba(201, 169, 110, 0.2);
+}
+
+a {
+    color: var(--azul);
+    text-decoration: none;
+}
+
+a:hover {
+    color: #a5e4ff;
+    text-decoration: underline;
+}
+
+form + p,
+.painel > p {
+    text-align: center;
+}
+
+/* Menu */
+
+.menu-opcoes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 25px 0;
+}
+
+.menu-opcoes a {
+    display: flex;
+    min-height: 85px;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    color: var(--texto);
+    text-align: center;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    background: linear-gradient(145deg, #202f46, #121b2b);
+    transition: 0.2s;
+}
+
+.menu-opcoes a:hover {
+    color: var(--azul);
+    border-color: var(--azul);
+    background: #1a2b40;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* Mensagens de validação */
+
+.mensagem {
+    min-height: 25px;
+    margin-top: 16px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.mensagem.erro {
+    color: var(--erro);
+}
+
+.mensagem.sucesso {
+    color: var(--sucesso);
+}
+
+/* Botões secundários */
+
+#btn-sair,
+#btn-encerrar {
+    margin-top: 12px;
+    color: var(--texto);
+    background: transparent;
+    border-color: #65758c;
+}
+
+#btn-sair:hover,
+#btn-encerrar:hover {
+    color: var(--erro);
+    border-color: var(--erro);
+    box-shadow: 0 0 15px rgba(255, 119, 119, 0.12);
+}
+
+/* Responsividade */
+
+@media (max-width: 520px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    .painel,
+    .container > main,
+    main.painel {
+        padding: 24px 18px;
+    }
+
+    .menu-opcoes {
+        grid-template-columns: 1fr;
+    }
+
+    button,
+    .botao {
+        width: 100%;
+    }
+}
